@@ -1,3 +1,6 @@
+# Purpose
+This is a Slackbot that uses Amazon Web Services such as AWS Lambda and SES  as well as Requests, Celery and Flask to send email content through to slack as soon as the email arrives.
+
 # Configuring AWS SES and Lambda Settings
 Make sure your active SES rule set is configured to receive emails on your desired address and then send them over to our Lambda function.
 
